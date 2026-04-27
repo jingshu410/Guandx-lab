@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "guandx-lab",
+  "compatibility_date": "2026-04-27",
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "Huanglab"
+  },
+  "compatibility_flags": [
+    "nodejs_compat"
+  ]
+}
